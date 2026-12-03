@@ -1,0 +1,117 @@
+{
+  "name": "permission-preview",
+  "version": "0.1.0",
+  "description": "Preview one React frontend as several roles: a typed role-capability matrix, a dev-only role switcher and MSW fixture responses for forbidden, unauthorized and loading states.",
+  "keywords": [
+    "permissions",
+    "rbac",
+    "roles",
+    "react",
+    "msw",
+    "mock",
+    "fixtures",
+    "storybook",
+    "authorization",
+    "developer-tools"
+  ],
+  "license": "MIT",
+  "author": "Afshin Haghighatnia (https://afshin.dev)",
+  "homepage": "https://afshinhaghighat.github.io/permission-preview/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/afshinhaghighat/permission-preview.git"
+  },
+  "bugs": {
+    "url": "https://github.com/afshinhaghighat/permission-preview/issues"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./react": {
+      "import": {
+        "types": "./dist/react.d.ts",
+        "default": "./dist/react.js"
+      },
+      "require": {
+        "types": "./dist/react.d.cts",
+        "default": "./dist/react.cjs"
+      }
+    },
+    "./msw": {
+      "import": {
+        "types": "./dist/msw.d.ts",
+        "default": "./dist/msw.js"
+      },
+      "require": {
+        "types": "./dist/msw.d.cts",
+        "default": "./dist/msw.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "dev": "vite --config example/vite.config.ts example",
+    "build:demo": "DEMO_BASE=/permission-preview/ vite build --config example/vite.config.ts example",
+    "preview:demo": "vite preview --config example/vite.config.ts example --port 4173",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build -o dist-demo/storybook",
+    "smoke:install": "bash scripts/smoke-install.sh",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "peerDependencies": {
+    "msw": ">=2",
+    "react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    },
+    "msw": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "@storybook/react-vite": "^11.0.2",
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/react": "^16.3.3",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "jsdom": "^31.0.1",
+    "msw": "^3.0.8",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "storybook": "^11.0.2",
+    "tsup": "^9.0.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}

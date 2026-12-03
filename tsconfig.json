@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "types": ["vite/client"],
+    "baseUrl": ".",
+    "paths": {
+      "permission-preview": ["./src/index.ts"],
+      "permission-preview/react": ["./src/react.tsx"],
+      "permission-preview/msw": ["./src/msw.ts"]
+    }
+  },
+  "include": ["src", "test", "example/src", "stories", "e2e", "playwright.config.ts"]
+}
