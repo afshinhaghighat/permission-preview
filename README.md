@@ -1,8 +1,11 @@
 # permission-preview
 
 [![CI](https://github.com/afshinhaghighat/permission-preview/actions/workflows/ci.yml/badge.svg)](https://github.com/afshinhaghighat/permission-preview/actions/workflows/ci.yml)
-[![npm](https://img.shields.io/npm/v/permission-preview.svg)](https://www.npmjs.com/package/permission-preview)
-[![license](https://img.shields.io/npm/l/permission-preview.svg)](./LICENSE)
+[![Deploy demo](https://github.com/afshinhaghighat/permission-preview/actions/workflows/pages.yml/badge.svg)](https://afshinhaghighat.github.io/permission-preview/)
+[![License: MIT](https://img.shields.io/github/license/afshinhaghighat/permission-preview)](./LICENSE)
+[![TypeScript](https://img.shields.io/badge/types-TypeScript-3178c6)](./src)
+<!-- Add the npm version badge back after the first `npm publish`:
+[![npm](https://img.shields.io/npm/v/permission-preview)](https://www.npmjs.com/package/permission-preview) -->
 
 **Preview one React frontend as several roles, using development fixtures.**
 
