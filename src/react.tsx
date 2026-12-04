@@ -151,6 +151,7 @@ export function RoleSwitcher({
       style={{
         ...position,
         font: '13px/1.4 system-ui, sans-serif',
+        fontFamily: 'inherit',
         background: '#111827',
         color: '#f9fafb',
         borderRadius: 10,
