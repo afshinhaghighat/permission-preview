@@ -596,8 +596,7 @@ function Footer() {
     <footer className="footer">
       <span className="brand"><Logo /> permission-preview</span>
       <span>
-        MIT © <a href="https://afshin.dev">Afshin Haghighatnia</a> · <a href={REPO}>GitHub</a> · <a href={`${REPO}/blob/main/docs/reference.md`}>Docs</a> ·{' '}
-        <a href="https://www.npmjs.com/package/permission-preview">npm</a>
+        MIT © <a href="https://afshin.dev">Afshin Haghighatnia</a> · <a href={REPO}>GitHub</a> · <a href={`${REPO}/blob/main/docs/reference.md`}>Docs</a>
       </span>
     </footer>
   );
