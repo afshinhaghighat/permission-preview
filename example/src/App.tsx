@@ -138,8 +138,8 @@ function Logo() {
   return (
     <svg width="26" height="26" viewBox="0 0 32 32" aria-hidden>
       <rect x="2" y="2" width="28" height="28" rx="9" fill="var(--ink)" />
-      <circle cx="12" cy="13" r="4" fill="#fbbf24" />
-      <circle cx="20" cy="13" r="4" fill="#5eead4" opacity=".9" />
+      <circle cx="12" cy="13" r="4" fill="#60a5fa" />
+      <circle cx="20" cy="13" r="4" fill="#bfdbfe" opacity=".9" />
       <path d="M8 23c2-3 6-3 8 0M16 23c2-3 6-3 8 0" stroke="#fff" strokeWidth="2" fill="none" strokeLinecap="round" />
     </svg>
   );
