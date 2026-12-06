@@ -1,4 +1,4 @@
-import { useMemo, useState, type ReactNode } from 'react';
+import { useMemo, useState } from 'react';
 import {
   Can,
   PermissionPreviewProvider,
@@ -13,9 +13,26 @@ import { ROLE_THEME } from './roleTheme';
 import { callApi, useApi, type ApiResult } from './useApi';
 import { CodeTabs, InstallPill } from './Code';
 import { SNIPPETS } from './snippets';
+import {
+  ArrowRight,
+  Eye,
+  EyeOff,
+  LayoutGrid,
+  Link,
+  Lock,
+  MessageSquare,
+  Pencil,
+  Plug,
+  ScrollText,
+  ShieldCheck,
+  Trash2,
+  Upload,
+  Zap,
+  type LucideIcon,
+} from 'lucide-react';
 
 type Doc = typeof DOC;
-type Action = { capability: Capability; method: string; path: string; tone?: 'danger' | 'quiet'; icon: ReactNode };
+type Action = { capability: Capability; method: string; path: string; tone?: 'danger' | 'quiet'; icon: LucideIcon };
 type LogEntry = {
   id: number;
   role: Role;
@@ -30,24 +47,21 @@ type LogEntry = {
 const REPO = 'https://github.com/afshinhaghighat/permission-preview';
 
 const I = {
-  edit: <path d="M4 20h4L19 9l-4-4L4 16v4zM14 6l4 4" />,
-  comment: <path d="M4 5h16v11H9l-5 4V5z" />,
-  publish: <path d="M12 3v12M7 8l5-5 5 5M5 21h14" />,
-  audit: <path d="M5 4h11l3 3v13H5zM9 10h6M9 14h6M9 18h3" />,
-  trash: <path d="M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13" />,
-  eye: <path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12zm10 3a3 3 0 100-6 3 3 0 000 6z" />,
-  lock: <path d="M6 11h12v9H6zM9 11V8a3 3 0 016 0v3" />,
-  plug: <path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 01-12 0V8zM12 17v4" />,
-  bolt: <path d="M13 2L4 14h7l-1 8 9-12h-7z" />,
-  link: <path d="M10 14a4 4 0 006 0l3-3a4 4 0 00-6-6l-1 1M14 10a4 4 0 00-6 0l-3 3a4 4 0 006 6l1-1" />,
-  shield: <path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z" />,
-  grid: <path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z" />,
-};
-const Icon = ({ d, size = 18 }: { d: ReactNode; size?: number }) => (
-  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
-    {d}
-  </svg>
-);
+  edit: Pencil,
+  comment: MessageSquare,
+  publish: Upload,
+  audit: ScrollText,
+  trash: Trash2,
+  eye: Eye,
+  eyeOff: EyeOff,
+  lock: Lock,
+  plug: Plug,
+  bolt: Zap,
+  link: Link,
+  shield: ShieldCheck,
+  grid: LayoutGrid,
+} satisfies Record<string, LucideIcon>;
+const Icon = ({ d: Glyph, size = 18 }: { d: LucideIcon; size?: number }) => <Glyph size={size} strokeWidth={1.8} aria-hidden />;
 
 const ACTIONS: Action[] = [
   { capability: 'doc.edit', method: 'PATCH', path: `/api/documents/${DOC.id}`, icon: I.edit },
@@ -403,7 +417,7 @@ function HiddenSummary() {
   if (hidden.length === 0) return <p className="hidden-note all">Nothing hidden: this role sees every action.</p>;
   return (
     <p className="hidden-note" data-testid="hidden-summary">
-      <Icon d={I.eye} size={14} /> Hidden for this role:{' '}
+      <Icon d={I.eyeOff} size={14} /> Hidden for this role:{' '}
       {hidden.map((a) => (
         <span key={a.capability} className="ghost-chip">{permissions.capabilities[a.capability].label}</span>
       ))}
