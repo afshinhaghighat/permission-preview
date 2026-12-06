@@ -612,7 +612,7 @@ function Footer() {
     <footer className="footer">
       <span className="brand"><Logo /> permission-preview</span>
       <span>
-        MIT © <a href="https://afshin.dev">Afshin Haghighatnia</a> · <a href={REPO}>GitHub</a> · <a href={`${REPO}/blob/main/docs/reference.md`}>Docs</a>
+        MIT © <a href="https://afshin.dev">Afshin Haghighatnia</a> · <a href={REPO}>GitHub</a> · <a href={`${REPO}/blob/main/docs/reference.md`}>Docs</a> · Icons by <a href="https://lucide.dev">Lucide</a>
       </span>
     </footer>
   );

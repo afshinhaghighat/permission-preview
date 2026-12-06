@@ -255,6 +255,10 @@ see what the UI does when it does. See [Server authorization boundary](./docs/re
 Issues and pull requests are welcome. Please run `npm run typecheck && npm test && npm run test:e2e`
 before opening a PR.
 
+## Credits
+
+The demo's icons come from [Lucide](https://lucide.dev) (ISC).
+
 ## License
 
 [MIT](./LICENSE) © [Afshin Haghighatnia](https://afshin.dev)
