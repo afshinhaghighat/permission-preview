@@ -498,7 +498,9 @@ function RolesAtAGlance() {
           <PermissionPreviewProvider config={permissions} store={stores[r]}>
             <GlanceList />
           </PermissionPreviewProvider>
-          <span className="glance-open">Open in playground →</span>
+          <span className="glance-open">
+            Open in playground <ArrowRight size={14} aria-hidden />
+          </span>
         </button>
       ))}
     </div>

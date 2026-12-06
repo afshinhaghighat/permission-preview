@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Check } from 'lucide-react';
 
 /** Tiny dependency-free highlighter: comments, strings, keywords, JSX tags. */
 function highlight(src: string) {
@@ -63,7 +64,15 @@ export function InstallPill() {
     >
       <span className="prompt">$</span>
       <code>{cmd}</code>
-      <span className="copy">{copied ? 'Copied ✓' : 'Copy'}</span>
+      <span className="copy">
+        {copied ? (
+          <>
+            Copied <Check size={12} strokeWidth={2.5} aria-hidden />
+          </>
+        ) : (
+          'Copy'
+        )}
+      </span>
     </button>
   );
 }

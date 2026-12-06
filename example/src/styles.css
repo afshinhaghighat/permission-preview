@@ -78,7 +78,7 @@ button { font: inherit; color: inherit; }
 .install { display: inline-flex; align-items: center; gap: 10px; background: var(--card); border: 1px solid var(--line-2); border-radius: 10px;
   padding: 8px 8px 8px 14px; cursor: pointer; font-size: 14px; }
 .install .prompt { color: var(--accent); font-family: var(--label); }
-.install .copy { font-size: 12px; background: var(--paper-2); border-radius: 6px; padding: 3px 8px; color: var(--ink-2); }
+.install .copy { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; background: var(--paper-2); border-radius: 6px; padding: 3px 8px; color: var(--ink-2); }
 
 /* sections */
 .section { padding: 80px max(16px, calc((100vw - 1180px) / 2)); }
@@ -172,7 +172,7 @@ button { font: inherit; color: inherit; }
 .glance-row.enabled { background: color-mix(in srgb, var(--c) 10%, transparent); color: var(--ink); } .glance-row.enabled .state { color: var(--c); }
 .glance-row.disabled { background: var(--warn-bg); } .glance-row.disabled .state { color: var(--warn); }
 .glance-row.hidden { color: var(--muted); border: 1.5px dashed var(--line-2); } .glance-row.hidden .name { text-decoration: line-through; }
-.glance-open { margin-top: auto; font-size: 13px; font-weight: 600; color: var(--c); }
+.glance-open { display: inline-flex; align-items: center; gap: 5px; margin-top: auto; font-size: 13px; font-weight: 600; color: var(--c); }
 
 /* matrix */
 .matrix-card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow); overflow: hidden; }
