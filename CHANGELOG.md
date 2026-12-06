@@ -1,16 +1,8 @@
 # Changelog
 
-All notable changes to this project are documented here. The format follows
-[Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
-[Semantic Versioning](https://semver.org/).
+All notable changes to this project are recorded here, one entry per release. Versions follow [Semantic Versioning](https://semver.org): fixes are patch releases and new features are minor releases. While the version is 0.x, breaking changes bump the minor version and are marked **Breaking:**. How releases are made is described in [RELEASING.md](RELEASING.md).
 
-## [Unreleased]
-
-### Changed
-
-- Redesigned the live demo as a full showcase: playground with role cards, scenario switch, mock product frame and API inspector; all roles side by side; interactive role matrix; feature overview and copyable setup code. Responsive and dark-mode aware.
-
-## [0.1.0] - 2026-12-03
+## [0.1.0](https://github.com/afshinhaghighat/permission-preview/releases/tag/v0.1.0) - 2026-12-03
 
 ### Added
 
@@ -21,6 +13,3 @@ All notable changes to this project are documented here. The format follows
 - React bindings: `PermissionPreviewProvider`, `usePermission`, `useRole`, `useScenario`, `<Can>` and a development-only `<RoleSwitcher>`.
 - MSW adapter `createHandlers()` (`permission-preview/msw`).
 - Runnable example app (live demo on GitHub Pages), Storybook stories, Playwright acceptance tests and an install smoke test.
-
-[Unreleased]: https://github.com/afshinhaghighat/permission-preview/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/afshinhaghighat/permission-preview/releases/tag/v0.1.0
