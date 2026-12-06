@@ -255,6 +255,10 @@ see what the UI does when it does. See [Server authorization boundary](./docs/re
 Issues and pull requests are welcome. Please run `npm run typecheck && npm test && npm run test:e2e`
 before opening a PR.
 
+## Changelog and versions
+
+Every merged change is logged in [CHANGELOG.md](CHANGELOG.md), and each version is tagged with a [GitHub release](https://github.com/afshinhaghighat/permission-preview/releases). Fixes are patch releases and new features are minor releases; while the version is 0.x, a breaking change is a minor release marked **Breaking:** in the changelog. Each pull request adds a changeset (`npx changeset`); see [RELEASING.md](RELEASING.md).
+
 ## License
 
 [MIT](./LICENSE) © [Afshin Haghighatnia](https://afshin.dev)
