@@ -13,3 +13,4 @@ All notable changes to this project are recorded here, one entry per release. Ve
 - React bindings: `PermissionPreviewProvider`, `usePermission`, `useRole`, `useScenario`, `<Can>` and a development-only `<RoleSwitcher>`.
 - MSW adapter `createHandlers()` (`permission-preview/msw`).
 - Runnable example app (live demo on GitHub Pages), Storybook stories, Playwright acceptance tests and an install smoke test.
+- Redesigned the live demo as a full showcase: playground with role cards, scenario switch, mock product frame and API inspector; all roles side by side; interactive role matrix; feature overview and copyable setup code. Responsive and dark-mode aware.
