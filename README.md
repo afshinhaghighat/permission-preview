@@ -19,7 +19,7 @@ never-ending loading states.
 **[API reference](./docs/reference.md)** ·
 **[Changelog](./CHANGELOG.md)**
 
-[![permission-preview demo: see your app through every role's eyes](./docs/assets/hero-montserrat.png)](https://afshinhaghighat.github.io/permission-preview/)
+[![permission-preview demo: see your app through every role's eyes](./docs/assets/hero-blue.png)](https://afshinhaghighat.github.io/permission-preview/)
 
 ## Why
 
@@ -42,15 +42,15 @@ The [live demo](https://afshinhaghighat.github.io/permission-preview/) shows eve
 inspector shows each mocked response. Here support staff can see **Edit**, but the API still answers `403`, and
 **Comment** is disabled with its reason:
 
-![Playground previewed as Support staff](./docs/assets/playground-montserrat.png)
+![Playground previewed as Support staff](./docs/assets/playground-blue.png)
 
 **2. All roles side by side.** Each card renders the same toolbar through its own provider and store:
 
-![Four roles side by side](./docs/assets/roles-at-a-glance-2026-12.png)
+![Four roles side by side](./docs/assets/roles-at-a-glance-blue.png)
 
 **3. Role matrix.** The whole fixture file as a table; click a column to preview that role:
 
-![Role matrix](./docs/assets/role-matrix-2026-12.png)
+![Role matrix](./docs/assets/role-matrix-blue.png)
 
 It also covers the loading and `401` scenarios, shareable `?role=&scenario=` links, the floating dev-only
 switcher kept in sync with the in-page controls, and the four-file setup with copyable code.
