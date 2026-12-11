@@ -1,6 +1,6 @@
 {
   "name": "permission-preview",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Preview one React frontend as several roles: a typed role-capability matrix, a dev-only role switcher and MSW fixture responses for forbidden, unauthorized and loading states.",
   "keywords": [
     "permissions",
